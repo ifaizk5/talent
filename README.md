@@ -1,0 +1,26 @@
+# Neul Labs talent
+
+A hub of talent for production AI: engineers who build agents in Python and Rust, and whose work is already public.
+
+Everyone listed here has had at least one pull request merged in a public [neul-labs](https://github.com/neul-labs) repository: Rust accelerators for the Python agent stack ([fast-langgraph](https://github.com/neul-labs/fast-langgraph), [fast-litellm](https://github.com/neul-labs/fast-litellm), [fast-crewai](https://github.com/neul-labs/fast-crewai)), a production runtime for agents ([fastagentic](https://github.com/neul-labs/fastagentic)), safe database access for agents ([ormai](https://github.com/neul-labs/ormai)), and Rust rewrites of everyday developer tools ([stout](https://github.com/neul-labs/stout), [rpytest](https://github.com/neul-labs/rpytest), [gity](https://github.com/neul-labs/gity)). Each page says what the person can do for you, whether they're available, and links the pull requests they got merged, so you can read the work before you get in touch.
+
+**Hiring or looking for help?** Browse the directory below and contact people through the links on their page, or [post a role](https://github.com/neul-labs/talent/issues/new?template=role.yml).
+
+**Contributed to neul-labs?** [Add yourself](JOINING.md) and let your merged work find you clients and employers.
+
+## Directory
+
+<!-- directory:start -->
+_No entries yet. Be the first: see [how to add yourself](JOINING.md)._
+<!-- directory:end -->
+
+## How it works
+
+- **Proof of work, not claims.** You can only be listed once a pull request of yours has been merged in a public neul-labs repository, and your page links it. An automated check confirms this on every pull request here, and the table shows how many neul-labs pull requests each person has had merged.
+- **Real profiles.** Everyone listed has a complete GitHub profile with a name, a bio and their own profile picture, on an account in good standing. Accounts GitHub has flagged or suspended can't be listed.
+- **Run by the maintainer.** [@dipankar](https://github.com/dipankar) reviews and merges every page and every role post.
+- **A directory, not a team.** A page here gives no access to any neul-labs repository and doesn't make anyone a member of the organisation. Contributors are credited separately, on the contributor wall on the [neul-labs profile](https://github.com/neul-labs).
+- **Direct contact.** You deal with people directly. Neul Labs doesn't broker work, take fees or commissions, or stand between you and anyone listed. We don't vouch for anyone beyond the public work linked on their page; do your own checks before hiring.
+- **Volunteer work stays volunteer.** Community contributions to neul-labs projects are unpaid. This directory exists so that work can lead to paid work of your own.
+
+Everything here is public.
